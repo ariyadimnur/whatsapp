@@ -1,0 +1,10 @@
+{
+  "halo": ["Halo juga! 😊", "Hai, apa kabar?", "Halo! Semoga harimu menyenangkan!"],
+  "harga": ["Harga produk A Rp100.000", "Produk B Rp250.000", "Silakan cek website kami untuk detail harga"],
+  "info": ["Website: https://contoh.com", "Info lengkap ada di sini: https://contoh.com/info"],
+  "assalamu'alaikum": ["Wa'alaikumussalam! Semoga hari Anda menyenangkan! 😊"],
+  "terima kasih": ["Sama-sama! 😊", "Terima kasih kembali!"],
+  "makasih": ["kembali kasih"],
+  "thank you": ["You're welcome! 😊", "No problem!"],
+  "assalamualaikum": ["*وَعَلَيْكُمُ السَّلاَمُ وَرَحْمَةُ اللهِ وَبَرَكَاتُهُ*"]
+}
